@@ -1,0 +1,5 @@
+# Weighted Pancake Flip Blitz: Fastest Minimum-Cost Stack Sorter
+
+[![make.fun · u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a](https://make.fun/badge/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a.svg)](https://make.fun/bounty/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a?utm_source=github&utm_medium=readme&utm_campaign=u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a)
+[![rank](https://make.fun/badge/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a/LyunCwan/pancake-flip-blitz/rank.svg)](https://make.fun/bounty/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a)
+[![reward](https://make.fun/badge/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a/LyunCwan/pancake-flip-blitz/reward.svg)](https://make.fun/bounty/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a?utm_source=github&utm_medium=readme&utm_campaign=u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a)
